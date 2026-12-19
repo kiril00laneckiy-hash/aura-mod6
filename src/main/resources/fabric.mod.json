@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "auramod",
+  "version": "${version}",
+  "name": "Aura Mod 2",
+  "description": "KillAura + AutoAim, TargetStrafe, highlight, auto axe. Menu: Right Shift.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.aura.AuraClient"]
+  },
+  "mixins": ["auramod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
